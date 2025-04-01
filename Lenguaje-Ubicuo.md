@@ -1,0 +1,2 @@
+- **Detalle de un conductor**: Registro de las variadas actividades que realiza el conductor asociadas a la plataforma.
+- **Papeleta de un conductor**: Información personal del conductor, incluyendo patente, necesaria para su ingreso en sistema SAP (asignación de ruta).
