@@ -1,0 +1,1 @@
+- que ocurre si lunes asiste, va zona cero y martes no asiste, el miércoles es baja prioridad para zona cero?
