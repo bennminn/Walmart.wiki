@@ -1,2 +1,6 @@
 - **Detalle de un conductor**: Registro de las variadas actividades que realiza el conductor asociadas a la plataforma, por ejemplo sus asistencias por día, hojas de ruta con toques realizados, etc...
 - **Papeleta de un conductor**: Información personal del conductor, incluyendo patente, necesaria para su ingreso en sistema SAP (asignación de ruta).
+- **Situación borde**: Contexto en el cual un conductor no puede salir inmediatamente del CD, específicamente:
+  - Cambiar tracto.
+  - Error en Rampla.
+  - Problema no identificado.
